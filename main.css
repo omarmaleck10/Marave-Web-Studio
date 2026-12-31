@@ -447,10 +447,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);}
 .mcta-cta{background:var(--accent);color:#000;}
 
 /* Cookie banner */
-#cookie-overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);backdrop-filter:blur(6px);z-index:9998;opacity:0;transition:opacity .4s;}
-#cookie-overlay.visible{opacity:1;}
-#cookie-banner{position:fixed;top:50%;left:50%;transform:translate(-50%,-48%);width:calc(100% - 2rem);max-width:560px;background:#0f0f0f;border:1px solid rgba(111,180,172,.25);border-radius:12px;z-index:9999;opacity:0;transition:opacity .4s,transform .4s;overflow:hidden;}
-#cookie-banner.visible{opacity:1;transform:translate(-50%,-50%);}
 .cb-header{background:rgba(111,180,172,.06);border-bottom:1px solid rgba(111,180,172,.15);padding:1.6rem 2rem 1.4rem;display:flex;align-items:center;gap:1rem;}
 .cb-header-icon{width:42px;height:42px;background:rgba(111,180,172,.12);border:1px solid rgba(111,180,172,.3);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;}
 .cb-title{font-family:var(--fh);font-weight:400;font-size:1.25rem;color:#f0ede8;margin-bottom:.2rem;}
@@ -469,7 +465,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);}
 .cb-divider{height:1px;background:rgba(255,255,255,.06);margin:0 2rem .4rem;}
 .cb-note{padding:.8rem 2rem 1.2rem;font-size:.68rem;color:#4a4744;display:flex;align-items:center;gap:.5rem;}
 .cb-note::before{content:'';width:16px;height:1px;background:#4a4744;flex-shrink:0;}
-#cookie-banner-prefs{display:none;}
 .cb-pref-item{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.06);gap:1.5rem;}
 .cb-pref-item:last-child{border-bottom:none;}
 .cb-pref-name{font-size:.82rem;color:#f0ede8;font-weight:500;}
@@ -516,7 +511,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);}
   .faq-item.open .faq-a{padding-bottom:1rem;}
   .footer-grid{grid-template-columns:1fr;}
   .footer-top{flex-direction:column;}
-  #cookie-banner{max-width:calc(100% - 1.5rem);}
   .cb-header,.cb-body,.cb-note{padding-left:1.4rem;padding-right:1.4rem;}
   .cb-actions,.cb-actions-prefs{padding:0 1.4rem 1.5rem;grid-template-columns:1fr;}
   .cb-divider{margin:0 1.4rem .4rem;}

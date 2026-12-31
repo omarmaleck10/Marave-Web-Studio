@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.maravewebstudio.com/</loc><lastmod>2026-10-14</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.maravewebstudio.com/</loc><lastmod>2026-12-31</lastmod><priority>1.0</priority></url>
   <url><loc>https://www.maravewebstudio.com/servicios/</loc><lastmod>2026-10-14</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.maravewebstudio.com/servicios/diseno-web-sevilla/</loc><lastmod>2026-10-14</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.maravewebstudio.com/servicios/apps-moviles-sevilla/</loc><lastmod>2026-10-14</lastmod><priority>0.9</priority></url>
@@ -8,11 +8,11 @@
   <url><loc>https://www.maravewebstudio.com/servicios/marketing-digital-sevilla/</loc><lastmod>2026-10-14</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.maravewebstudio.com/servicios/gestion-redes-sociales/</loc><lastmod>2026-10-14</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.maravewebstudio.com/servicios/email-marketing/</loc><lastmod>2026-10-14</lastmod><priority>0.9</priority></url>
-  <url><loc>https://www.maravewebstudio.com/nosotros/</loc><lastmod>2026-10-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.maravewebstudio.com/proyectos/</loc><lastmod>2026-10-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.maravewebstudio.com/presupuesto/</loc><lastmod>2026-10-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.maravewebstudio.com/contacto/</loc><lastmod>2026-10-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.maravewebstudio.com/blog/</loc><lastmod>2026-10-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.maravewebstudio.com/nosotros/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.maravewebstudio.com/proyectos/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.maravewebstudio.com/presupuesto/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.maravewebstudio.com/contacto/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.maravewebstudio.com/blog/</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.maravewebstudio.com/diseno-web-dos-hermanas/</loc><lastmod>2026-10-14</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.maravewebstudio.com/diseno-web-alcala-de-guadaira/</loc><lastmod>2026-10-14</lastmod><priority>0.9</priority></url>
   <url><loc>https://www.maravewebstudio.com/diseno-web-mairena-del-aljarafe/</loc><lastmod>2026-10-14</lastmod><priority>0.9</priority></url>
@@ -45,4 +45,7 @@
   <url><loc>https://www.maravewebstudio.com/blog/redes-sociales-para-autonomos/</loc><lastmod>2026-10-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.maravewebstudio.com/blog/inteligencia-artificial-para-pymes/</loc><lastmod>2026-10-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.maravewebstudio.com/blog/agencia-marketing-digital-sevilla-como-elegir/</loc><lastmod>2026-10-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.maravewebstudio.com/casos/reformas-dodo/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.maravewebstudio.com/casos/english-way/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.maravewebstudio.com/casos/acertlio/</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
 </urlset>

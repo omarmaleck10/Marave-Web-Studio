@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "maravewebstudio.com"
+        }
+      ],
+      "destination": "https://www.maravewebstudio.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/blog/precio-web-para-autonomos-en-espana",
       "destination": "/blog/cuanto-cuesta-una-pagina-web-en-sevilla/",
       "permanent": true
@@ -432,6 +443,54 @@
     {
       "source": "/blog/agencia-marketing-digital-sevilla-como-elegir/",
       "destination": "/blog-agencia-marketing-digital-sevilla-como-elegir.html"
+    },
+    {
+      "source": "/casos/reformas-dodo",
+      "destination": "/casos-reformas-dodo.html"
+    },
+    {
+      "source": "/casos/reformas-dodo/",
+      "destination": "/casos-reformas-dodo.html"
+    },
+    {
+      "source": "/casos/english-way",
+      "destination": "/casos-english-way.html"
+    },
+    {
+      "source": "/casos/english-way/",
+      "destination": "/casos-english-way.html"
+    },
+    {
+      "source": "/casos/acertlio",
+      "destination": "/casos-acertlio.html"
+    },
+    {
+      "source": "/casos/acertlio/",
+      "destination": "/casos-acertlio.html"
+    },
+    {
+      "source": "/recursos/checklist-presupuesto-web",
+      "destination": "/recursos-checklist-presupuesto-web.html"
+    },
+    {
+      "source": "/recursos/checklist-presupuesto-web/",
+      "destination": "/recursos-checklist-presupuesto-web.html"
+    },
+    {
+      "source": "/recursos/checklist-seo-local",
+      "destination": "/recursos-checklist-seo-local.html"
+    },
+    {
+      "source": "/recursos/checklist-seo-local/",
+      "destination": "/recursos-checklist-seo-local.html"
+    },
+    {
+      "source": "/recursos/guia-ia-para-tu-negocio",
+      "destination": "/recursos-guia-ia-para-tu-negocio.html"
+    },
+    {
+      "source": "/recursos/guia-ia-para-tu-negocio/",
+      "destination": "/recursos-guia-ia-para-tu-negocio.html"
     }
   ],
   "headers": [

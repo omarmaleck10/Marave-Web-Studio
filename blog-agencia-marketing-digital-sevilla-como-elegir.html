@@ -286,6 +286,7 @@ a:focus-visible,button:focus-visible,.faq-q:focus-visible{outline:2px solid var(
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.maravewebstudio.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.maravewebstudio.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Agencia de marketing digital en Sevilla: cómo elegir sin equivocarte", "item": "https://www.maravewebstudio.com/blog/agencia-marketing-digital-sevilla-como-elegir/"}]}</script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<link rel="stylesheet" href="/site-fixes.css">
 </head>
 <body>
 <nav class="site-nav" aria-label="Navegación principal">
@@ -348,7 +349,7 @@ a:focus-visible,button:focus-visible,.faq-q:focus-visible{outline:2px solid var(
 <tr><td>Gestión de Google Ads o Meta Ads</td><td>200€ – 800€ más la inversión en anuncios</td></tr>
 <tr><td>Gestión de redes sociales (1-2 redes)</td><td>250€ – 700€</td></tr>
 </table></div>
-<p>Rangos orientativos sin IVA. Para comparar, mis planes de marketing van de 399€ a 1.199€ al mes y los de redes sociales de 249€ a 649€, sin permanencia.</p>
+<p>Rangos orientativos, IVA no incluido. Para comparar, mis planes de marketing van de 399€ a 1.199€ al mes y los de redes sociales de 249€ a 649€, sin permanencia.</p>
 
 <h2>Señales de alerta</h2>
 <ul>
@@ -370,6 +371,37 @@ a:focus-visible,button:focus-visible,.faq-q:focus-visible{outline:2px solid var(
 </ul>
 </div>
 </article>
+<style>
+.lead-box{max-width:720px;margin:0 auto 2.4rem;padding:0 5vw;}
+.lead-box form,.lead-box .lb-ok{background:linear-gradient(135deg,#16221f,#111);border:1px solid rgba(111,180,172,.35);border-radius:12px;padding:1.6rem;}
+.lead-box h2{font-family:'Fraunces',serif;font-weight:400;font-size:1.25rem;color:#f0ede8;margin:0 0 .4rem;}
+.lead-box p{font-size:.85rem;color:#9a9590;line-height:1.65;margin:0 0 1rem;}
+.lead-box .lb-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.lead-box input[type=email]{flex:1;min-width:200px;background:#0a0a0a;border:1px solid rgba(255,255,255,.15);color:#f0ede8;padding:.75rem .9rem;border-radius:6px;font-family:Poppins,sans-serif;font-size:.85rem;}
+.lead-box .lb-legal{display:flex;gap:.5rem;align-items:flex-start;margin-top:.8rem;font-size:.72rem;color:#6a6762;}
+.lead-box .lb-legal a{color:#6fb4ac;}
+.lead-box .lb-ok{display:none;}
+@media(max-width:640px){.lead-box{padding:0 1.2rem;}}
+</style>
+<aside class="lead-box" aria-label="Recurso descargable">
+  <form class="lb-form" action="https://formspree.io/f/xykvkyrg" method="POST" data-res="/recursos/checklist-presupuesto-web/" novalidate>
+    <h2>Descarga la checklist para comparar presupuestos de una web</h2><p>Las preguntas que debes hacer, los costes que no suelen contarte y las señales de alerta, en una hoja que puedes imprimir.</p>
+    <input type="hidden" name="_subject" value="Descarga: Checklist para pedir presupuesto de una página web">
+    <input type="hidden" name="recurso" value="Checklist para pedir presupuesto de una página web"><input type="hidden" name="articulo" value="/blog/agencia-marketing-digital-sevilla-como-elegir/">
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+    <div class="lb-row"><input type="email" name="email" required placeholder="tu@email.com" aria-label="Tu email"><button class="btn-p" type="submit">Descargar gratis</button></div>
+    <label class="lb-legal"><input type="checkbox" name="legal" required> Acepto la <a href="/privacidad/">política de privacidad</a>. Usaremos tu email solo para enviarte este recurso.</label>
+  </form>
+  <div class="lb-ok"><h2>Listo</h2><p>Aquí tienes el recurso: <a href="/recursos/checklist-presupuesto-web/" style="color:#6fb4ac">abrir checklist para pedir presupuesto de una página web</a>.</p></div>
+</aside>
+<script>(function(){var f=document.currentScript.previousElementSibling.querySelector('.lb-form');if(!f)return;f.dataset.t=Date.now();
+f.addEventListener('submit',async function(e){e.preventDefault();if(f._gotcha&&f._gotcha.value)return;
+var em=f.email.value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){alert('Introduce un email válido.');return;}
+if(!f.legal.checked){alert('Acepta la política de privacidad para descargar.');return;}
+var b=f.querySelector('button');b.disabled=true;b.textContent='Enviando…';
+try{var r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+if(r.ok){f.style.display='none';f.nextElementSibling.style.display='block';setTimeout(function(){location.href=f.dataset.res;},1200);}
+else{b.disabled=false;b.textContent='Error, inténtalo de nuevo';}}catch(x){b.disabled=false;b.textContent='Error, inténtalo de nuevo';}});})();</script>
 <aside class="post-cta"><div class="post-cta-box">
   <h2>¿Lo vemos para tu negocio?</h2>
   <p>Te respondo en menos de 48 horas con una propuesta cerrada. Sin compromiso.</p>
@@ -383,7 +415,7 @@ a:focus-visible,button:focus-visible,.faq-q:focus-visible{outline:2px solid var(
       <a class="logo" href="/"><div class="logo-txt"><span class="logo-main">MARAVE</span><span class="logo-sub">WEB STUDIO</span></div></a>
       <p>Estudio de diseño web en Sevilla. Webs, SEO local, IA y marketing para pymes y autónomos del área metropolitana y de toda España.</p>
       <div class="footer-contact-line"><a href="tel:+34631275431">+34 631 275 431</a></div>
-      <div class="footer-contact-line"><a href="mailto:info@maravewebstudio.com">info@maravewebstudio.com</a></div>
+      <div class="footer-contact-line"><a href="mailto:info@maravewebstudio.com">info@maravewebstudio.com</a></div><div class="footer-contact-line">Lunes a viernes, 9:00 – 19:00</div><div class="footer-contact-line"><a href="https://share.google/JBmgkpNuwTD71bkJy" target="_blank" rel="noopener">Ficha de Google ↗</a></div>
     </div>
     <div class="footer-col"><h5>Servicios</h5><ul><li><a href="/servicios/diseno-web-sevilla/">Diseño web</a></li><li><a href="/servicios/apps-moviles-sevilla/">Apps móviles</a></li><li><a href="/servicios/integraciones-ia/">Integraciones IA</a></li><li><a href="/servicios/marketing-digital-sevilla/">Marketing digital</a></li><li><a href="/servicios/gestion-redes-sociales/">Redes sociales</a></li><li><a href="/servicios/email-marketing/">Email marketing</a></li></ul></div>
     <div class="footer-col"><h5>Estudio</h5><ul>
@@ -397,7 +429,7 @@ a:focus-visible,button:focus-visible,.faq-q:focus-visible{outline:2px solid var(
   <div class="footer-zones"><strong>Diseño web en:</strong><a href="/servicios/diseno-web-sevilla/">Sevilla</a> · <a href="/diseno-web-dos-hermanas/">Dos Hermanas</a> · <a href="/diseno-web-alcala-de-guadaira/">Alcalá de Guadaíra</a> · <a href="/diseno-web-mairena-del-aljarafe/">Mairena del Aljarafe</a> · <a href="/diseno-web-tomares/">Tomares</a> · <a href="/diseno-web-bormujos/">Bormujos</a> · <a href="/diseno-web-camas/">Camas</a> · <a href="/diseno-web-san-juan-de-aznalfarache/">San Juan de Aznalfarache</a> · <a href="/diseno-web-la-rinconada/">La Rinconada</a> · <a href="/diseno-web-utrera/">Utrera</a> · <a href="/diseno-web-coria-del-rio/">Coria del Río</a></div>
   <div class="footer-bottom">
     <p>© 2026 <span>Marave Web Studio</span> · Todos los derechos reservados</p>
-    <p>Precios sin IVA</p>
+    <p>IVA no incluido</p>
   </div>
 </footer>
 <a href="https://wa.me/34631275431" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
