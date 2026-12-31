@@ -64,6 +64,7 @@ main{padding-top:62px!important;}
 .near-links{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1rem;}
 .near-links a{font-size:.78rem;color:#9a9590;border:1px solid rgba(255,255,255,.12);padding:.45rem .9rem;border-radius:20px;text-decoration:none;}
 .near-links a:hover{color:#6fb4ac;border-color:#6fb4ac;}</style>
+<link rel="stylesheet" href="/site-fixes.css">
 </head>
 <body>
 
@@ -305,7 +306,7 @@ main{padding-top:62px!important;}
       <a class="logo" href="/"><div class="logo-txt"><span class="logo-main">MARAVE</span><span class="logo-sub">WEB STUDIO</span></div></a>
       <p style="font-size:.82rem;color:#6a6762;margin-top:1rem;line-height:1.8;">Agencia digital en Sevilla. Diseño web, apps, IA y marketing para pymes y autónomos.</p>
       <div class="footer-contact-line"><a href="tel:+34631275431">+34 631 275 431</a></div>
-      <div class="footer-contact-line"><a href="mailto:info@maravewebstudio.com">info@maravewebstudio.com</a></div>
+      <div class="footer-contact-line"><a href="mailto:info@maravewebstudio.com">info@maravewebstudio.com</a></div><div class="footer-contact-line">Lunes a viernes, 9:00 – 19:00</div><div class="footer-contact-line"><a href="https://share.google/JBmgkpNuwTD71bkJy" target="_blank" rel="noopener">Ficha de Google ↗</a></div>
     </div>
     <div class="footer-col">
       <h5>Servicios</h5>
@@ -362,5 +363,6 @@ main{padding-top:62px!important;}
   document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){var item=q.closest('.faq-item');var wasOpen=item.classList.contains('open');document.querySelectorAll('.faq-item.open').forEach(function(i){i.classList.remove('open');});if(!wasOpen)item.classList.add('open');});});
 })();
 </script>
+<script src="/cookies-banner.js" defer></script>
 </body>
 </html>

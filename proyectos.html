@@ -203,6 +203,7 @@ footer .footer-col a:hover{color:var(--accent)!important;}
 .near-links{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1rem;}
 .near-links a{font-size:.78rem;color:#9a9590;border:1px solid rgba(255,255,255,.12);padding:.45rem .9rem;border-radius:20px;text-decoration:none;}
 .near-links a:hover{color:#6fb4ac;border-color:#6fb4ac;}</style>
+<link rel="stylesheet" href="/site-fixes.css">
 </head>
 <body>
 
@@ -257,7 +258,7 @@ footer .footer-col a:hover{color:var(--accent)!important;}
     <nav class="ph-breadcrumb"><a href="/">Inicio</a><span>→</span><span class="current">Trabajos</span></nav>
     <div class="eyebrow">Portfolio</div>
     <h1 class="ph-h1">Proyectos que<br><em>hablan por sí solos.</em></h1>
-    <p class="ph-sub">Webs, apps y campañas que han generado resultados reales para negocios de toda España.</p>
+    <p class="ph-sub">Webs, apps y diseño para negocios reales. En los proyectos marcados puedes ver el caso completo con sus datos de Google Search Console.</p>
   </section>
 
   <section class="port-section">
@@ -301,7 +302,7 @@ footer .footer-col a:hover{color:var(--accent)!important;}
       <a class="logo" href="/"><div class="logo-txt"><span class="logo-main">MARAVE</span><span class="logo-sub">WEB STUDIO</span></div></a>
       <p>Agencia digital en España. Diseño web, apps, IA y marketing para pymes y autónomos.</p>
       <div class="footer-contact-line"><a href="tel:+34631275431">+34 631 275 431</a></div>
-      <div class="footer-contact-line"><a href="mailto:info@maravewebstudio.com">info@maravewebstudio.com</a></div>
+      <div class="footer-contact-line"><a href="mailto:info@maravewebstudio.com">info@maravewebstudio.com</a></div><div class="footer-contact-line">Lunes a viernes, 9:00 – 19:00</div><div class="footer-contact-line"><a href="https://share.google/JBmgkpNuwTD71bkJy" target="_blank" rel="noopener">Ficha de Google ↗</a></div>
     </div>
     <div class="footer-col"><h5>Servicios</h5><ul>
       <li><a href="/servicios/diseno-web-sevilla/">Diseño web</a></li>
@@ -325,7 +326,7 @@ footer .footer-col a:hover{color:var(--accent)!important;}
   <div class="footer-zones"><strong>Diseño web en:</strong><a href="/servicios/diseno-web-sevilla/">Sevilla</a> · <a href="/diseno-web-dos-hermanas/">Dos Hermanas</a> · <a href="/diseno-web-alcala-de-guadaira/">Alcalá de Guadaíra</a> · <a href="/diseno-web-mairena-del-aljarafe/">Mairena del Aljarafe</a> · <a href="/diseno-web-tomares/">Tomares</a> · <a href="/diseno-web-bormujos/">Bormujos</a> · <a href="/diseno-web-camas/">Camas</a> · <a href="/diseno-web-san-juan-de-aznalfarache/">San Juan de Aznalfarache</a> · <a href="/diseno-web-la-rinconada/">La Rinconada</a> · <a href="/diseno-web-utrera/">Utrera</a> · <a href="/diseno-web-coria-del-rio/">Coria del Río</a></div>
   <div class="footer-bottom">
     <p>© 2026 <span>Marave Web Studio</span> · Todos los derechos reservados</p>
-    <p>Precios sin IVA</p>
+    <p>IVA no incluido</p>
   </div>
 </footer>
 
@@ -349,6 +350,7 @@ const PROYECTOS = [
     sector: 'Web',
     desc: 'Web para una plataforma de simulacros Cambridge por ordenador (B2, C1 y C2) con corrección del Writing por IA, prueba gratuita y sección para academias.',
     url: 'https://acertlio.com',
+    caso: '/casos/acertlio/',
     img: '/img/proyectos/acertlio.webp'
   },
   {
@@ -356,6 +358,7 @@ const PROYECTOS = [
     sector: 'Web',
     desc: 'Web para una academia de inglés en Santa Justa, Sevilla: cursos para todas las edades, exámenes Cambridge y Trinity y prueba de nivel gratuita.',
     url: 'https://englishwayspain.com',
+    caso: '/casos/english-way/',
     img: '/img/proyectos/english-way.webp'
   },
   {
@@ -370,6 +373,7 @@ const PROYECTOS = [
     sector: 'Reformas',
     desc: 'Web corporativa con solicitud de presupuesto online para empresa de reformas en Sevilla y Andalucía.',
     url: 'https://reformasdodo.com',
+    caso: '/casos/reformas-dodo/',
     img: '/img/proyectos/reformas-dodo.webp'
   },
   {
@@ -457,16 +461,17 @@ function renderProyectos(filter) {
            <div class="pcp-tagline">${p.phTag || 'Proyecto <em>digital</em>'}</div>
            <div class="pcp-cta">${p.phCta || 'Ver proyecto'}</div>
          </div>`;
-    const ext = p.url && p.url !== '#' ? 'target="_blank" rel="noopener noreferrer"' : '';
-    return `<a href="${p.url || '#'}" class="port-card" ${ext} aria-label="${p.title}">
+    const href = p.caso || p.url || '#';
+    const ext = !p.caso && p.url && p.url !== '#' ? 'target="_blank" rel="noopener noreferrer"' : '';
+    return `<a href="${href}" class="port-card" ${ext} aria-label="${p.caso ? 'Ver el caso de ' : ''}${p.title}">
       ${imgHtml}
       <div class="port-card-body">
         <span class="port-card-tag">${p.sector}</span>
         <h3 class="port-card-title">${p.title}</h3>
         <p class="port-card-desc">${p.desc}</p>
         <div class="port-card-footer">
-          <span class="port-card-url">${urlClean || 'Proyecto interno'}</span>
-          <span class="port-card-arrow">↗</span>
+          <span class="port-card-url">${p.caso ? 'Ver el caso con resultados' : (urlClean || 'Proyecto interno')}</span>
+          <span class="port-card-arrow">${p.caso ? '→' : '↗'}</span>
         </div>
       </div>
     </a>`;
@@ -590,5 +595,6 @@ window.toggleMenu = openDrawer;
 window.toggleSvcMenu = toggleSvcMenu;
 document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeDrawer(); });
 </script>
+<script src="/cookies-banner.js" defer></script>
 </body>
 </html>

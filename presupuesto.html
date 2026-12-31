@@ -190,7 +190,8 @@ main{padding-top:62px;min-height:100vh;}
 /* ── RESPONSIVE ── */
 @media(max-width:1024px){
   .page-wrap{grid-template-columns:1fr;gap:1.5rem;}
-  .result-side{position:static;order:-1;}
+  .result-side{position:static;order:0;}
+  .mini-total{display:flex!important;}
   .rc-header{display:flex;align-items:center;gap:1.5rem;}
   .rc-total{font-size:1.8rem;}
 }
@@ -231,6 +232,13 @@ footer{border-top:1px solid rgba(255,255,255,.07);}
 .footer-bottom{display:flex;justify-content:space-between;padding:1.2rem 5vw;font-size:.7rem;color:#4a4744;flex-wrap:wrap;gap:.4rem;}
 .footer-bottom span{color:#f0ede8;}
 @media(max-width:768px){.footer-grid{grid-template-columns:1fr 1fr;padding:2rem 1.2rem;}.footer-brand{grid-column:1/-1;}.footer-bottom{flex-direction:column;text-align:center;padding:1rem 1.2rem;}}
+.mini-total{display:none;position:sticky;top:62px;z-index:20;margin:-1rem 0 1.6rem;padding:.65rem .9rem;background:#111;border:1px solid rgba(111,180,172,.3);border-radius:8px;justify-content:space-between;align-items:baseline;gap:.8rem;font-family:'Poppins',sans-serif;}
+.mini-total span{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:#6a6762;}
+.mini-total b{font-family:'Fraunces',serif;font-weight:400;font-size:1.15rem;color:#6fb4ac;}
+.mini-total small{display:block;font-size:.68rem;color:#9a9590;text-align:right;}
+.more-extras{grid-column:1/-1;background:transparent;border:1px dashed rgba(111,180,172,.4);color:#6fb4ac;border-radius:6px;padding:.6rem;font-family:'Poppins',sans-serif;font-size:.75rem;cursor:pointer;}
+.more-extras:hover{background:rgba(111,180,172,.06);}
+.fg .opt{color:#6a6762;text-transform:none;letter-spacing:0;font-size:.68rem;}
 </style>
 <!-- Vercel Analytics -->
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script>
@@ -241,6 +249,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);}
 .near-links{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1rem;}
 .near-links a{font-size:.78rem;color:#9a9590;border:1px solid rgba(255,255,255,.12);padding:.45rem .9rem;border-radius:20px;text-decoration:none;}
 .near-links a:hover{color:#6fb4ac;border-color:#6fb4ac;}</style>
+<link rel="stylesheet" href="/site-fixes.css">
 </head>
 <body>
 
@@ -302,6 +311,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);}
     </div>
 
     <!-- STEPS PROGRESS -->
+    <div class="mini-total" aria-live="polite"><span>Estimación</span><div><b id="mt-total">0 €</b><small id="mt-monthly"></small></div></div>
     <div class="steps-progress" role="tablist">
       <div class="step-item active" id="sp-1" onclick="goStep(1)">
         <div class="step-circle">1</div>
@@ -772,7 +782,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);}
       </div>
 
       <div class="fg">
-        <label>¿Cuándo necesitas tenerlo?</label>
+        <label>¿Cuándo necesitas tenerlo? <span class="opt">(opcional)</span></label>
         <div class="timeline-opts">
           <div class="timeline-opt" onclick="selectTimeline(this)">
             <div class="timeline-opt-label">Lo antes posible</div>
@@ -834,13 +844,13 @@ footer{border-top:1px solid rgba(255,255,255,.07);}
             <input type="email" id="f-email" name="email" required placeholder="tu@email.com" maxlength="200">
           </div>
           <div class="fg">
-            <label for="f-tel">Teléfono</label>
+            <label for="f-tel" id="f-tel-label">Teléfono <span class="opt">(opcional)</span></label>
             <input type="tel" id="f-tel" name="telefono" placeholder="+34 600 000 000" maxlength="20">
           </div>
         </div>
         <div class="fg">
           <label>¿Cómo prefieres que te contactemos?</label>
-          <select name="contacto_preferido">
+          <select name="contacto_preferido" id="f-canal">
             <option>Email</option>
             <option>WhatsApp</option>
             <option>Llamada telefónica</option>
@@ -848,8 +858,9 @@ footer{border-top:1px solid rgba(255,255,255,.07);}
           </select>
         </div>
         <div class="fg">
-          <label>¿Cómo nos has conocido?</label>
+          <label>¿Cómo nos has conocido? <span class="opt">(opcional)</span></label>
           <select name="fuente">
+            <option value="">Prefiero no decirlo</option>
             <option>Google / búsqueda</option>
             <option>Instagram</option>
             <option>LinkedIn</option>
@@ -897,7 +908,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);}
           <div class="rc-empty">Selecciona servicios en el paso 1</div>
         </div>
         <div class="rc-disclaimer">
-          <strong>Precio orientativo, sin IVA.</strong> La propuesta final puede variar tras revisar los detalles de tu proyecto. Siempre enviamos precio cerrado antes de empezar.
+          <strong>Precio orientativo, IVA no incluido.</strong> La propuesta final puede variar tras revisar los detalles de tu proyecto. Siempre enviamos precio cerrado antes de empezar.
         </div>
         <div style="padding:.5rem 0;font-size:.72rem;color:var(--muted);font-family:'Poppins',sans-serif;line-height:1.6;">
           <div style="display:flex;align-items:flex-start;gap:.5rem;margin-bottom:.4rem;">
@@ -923,7 +934,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);}
       <a class="logo" href="/"><div class="logo-txt"><span class="logo-main">MARAVE</span><span class="logo-sub">WEB STUDIO</span></div></a>
       <p>Agencia digital en España. Diseño web, apps, IA y marketing para pymes y autónomos.</p>
       <div class="footer-contact-line"><a href="tel:+34631275431">+34 631 275 431</a></div>
-      <div class="footer-contact-line"><a href="mailto:info@maravewebstudio.com">info@maravewebstudio.com</a></div>
+      <div class="footer-contact-line"><a href="mailto:info@maravewebstudio.com">info@maravewebstudio.com</a></div><div class="footer-contact-line">Lunes a viernes, 9:00 – 19:00</div><div class="footer-contact-line"><a href="https://share.google/JBmgkpNuwTD71bkJy" target="_blank" rel="noopener">Ficha de Google ↗</a></div>
     </div>
     <div class="footer-col"><h5>Servicios</h5><ul>
       <li><a href="/servicios/diseno-web-sevilla/">Diseño web</a></li>
@@ -949,7 +960,7 @@ footer{border-top:1px solid rgba(255,255,255,.07);}
   <div class="footer-zones"><strong>Diseño web en:</strong><a href="/servicios/diseno-web-sevilla/">Sevilla</a> · <a href="/diseno-web-dos-hermanas/">Dos Hermanas</a> · <a href="/diseno-web-alcala-de-guadaira/">Alcalá de Guadaíra</a> · <a href="/diseno-web-mairena-del-aljarafe/">Mairena del Aljarafe</a> · <a href="/diseno-web-tomares/">Tomares</a> · <a href="/diseno-web-bormujos/">Bormujos</a> · <a href="/diseno-web-camas/">Camas</a> · <a href="/diseno-web-san-juan-de-aznalfarache/">San Juan de Aznalfarache</a> · <a href="/diseno-web-la-rinconada/">La Rinconada</a> · <a href="/diseno-web-utrera/">Utrera</a> · <a href="/diseno-web-coria-del-rio/">Coria del Río</a></div>
   <div class="footer-bottom">
     <p>© 2026 <span>Marave Web Studio</span> · Todos los derechos reservados</p>
-    <p>Precios sin IVA</p>
+    <p>IVA no incluido</p>
   </div>
 </footer>
 
@@ -1069,11 +1080,11 @@ function calcUpdate(){
       `<div class="rc-line"><span class="rc-line-label">${ln.l}</span><span class="rc-line-val">${ln.v}</span></div>`
     ).join('');
     if(oneOff > 0){
-      totalEl.textContent = 'desde '+oneOff.toLocaleString('es-ES')+' € + IVA';
-      sinceEl.textContent = 'pago único';
+      totalEl.textContent = 'desde '+oneOff.toLocaleString('es-ES')+' €';
+      sinceEl.textContent = 'pago único · IVA no incluido';
     } else {
       totalEl.textContent = 'desde '+monthly.toLocaleString('es-ES')+' €/mes';
-      sinceEl.textContent = 'cuota mensual';
+      sinceEl.textContent = 'cuota mensual · IVA no incluido';
     }
     if(monthly > 0 && oneOff > 0){
       monthlyEl.textContent = '+ '+monthly.toLocaleString('es-ES')+'€/mes servicios recurrentes';
@@ -1103,7 +1114,48 @@ function syncDetailGroups(){
   });
   const msg = document.getElementById('no-svc-msg');
   if(msg) msg.style.display = selectedSvcs.size === 0 ? 'block' : 'none';
+  foldExtras();
 }
+
+// Muestra 4 extras recomendados por bloque y pliega el resto
+function foldExtras(){
+  document.querySelectorAll('.detail-group.visible .dg-opts').forEach(box => {
+    if(box.dataset.folded) return;
+    const extras = [...box.querySelectorAll('.dg-opt[data-key="extra"]')];
+    if(extras.length <= 5) return;
+    box.dataset.folded = '1';
+    const hidden = extras.slice(4).filter(o => !o.classList.contains('sel'));
+    hidden.forEach(o => o.style.display = 'none');
+    const btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'more-extras';
+    btn.textContent = 'Ver más extras (' + hidden.length + ')';
+    btn.onclick = () => { hidden.forEach(o => o.style.display = ''); btn.remove(); };
+    box.appendChild(btn);
+  });
+}
+
+// Copia la estimación en la barra compacta de móvil
+(function(){
+  const t = document.getElementById('rc-total'), m = document.getElementById('rc-monthly');
+  const mt = document.getElementById('mt-total'), mm = document.getElementById('mt-monthly');
+  if(!t || !mt) return;
+  const sync = () => { mt.textContent = t.textContent; if(mm && m) mm.textContent = m.textContent; };
+  new MutationObserver(sync).observe(t, {childList:true, characterData:true, subtree:true});
+  if(m) new MutationObserver(sync).observe(m, {childList:true, characterData:true, subtree:true});
+  sync();
+})();
+
+// Teléfono obligatorio solo si eliges WhatsApp o llamada
+(function(){
+  const canal = document.getElementById('f-canal'), lab = document.getElementById('f-tel-label'), tel = document.getElementById('f-tel');
+  if(!canal || !lab || !tel) return;
+  const upd = () => {
+    const need = /WhatsApp|Llamada/i.test(canal.value);
+    tel.required = need;
+    lab.innerHTML = need ? 'Teléfono *' : 'Teléfono <span class="opt">(opcional)</span>';
+  };
+  canal.addEventListener('change', upd); upd();
+})();
 
 // ── STEP NAVIGATION ─────────────────────────────────
 function goStep(n){
@@ -1166,6 +1218,8 @@ document.addEventListener('DOMContentLoaded', function(){
 
     if(!nombre){ alert('Por favor, introduce tu nombre.'); return; }
     if(!isEmail(email)){ alert('Por favor, introduce un email válido.'); return; }
+    const telEl = form.querySelector('[name="telefono"]');
+    if(telEl && telEl.required && telEl.value.replace(/[^0-9]/g,'').length < 9){ alert('Para contactarte por WhatsApp o teléfono necesitamos tu número.'); return; }
     if(!legal.checked){ alert('Debes aceptar la política de privacidad.'); return; }
 
     calcUpdate();
@@ -1197,5 +1251,6 @@ function closeDrawer(){var m=document.getElementById('mobile-menu');var ov=docum
 function toggleSvcMenu(){var t=document.getElementById('drawer-svc-toggle');var s=document.getElementById('drawer-submenu');if(!t||!s)return;var open=s.classList.toggle('open');t.classList.toggle('open',open);}
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDrawer();});
 </script>
+<script src="/cookies-banner.js" defer></script>
 </body>
 </html>
